@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 2,
+  "applicationId": "com.lifeflow.app",
+  "channel": "beta",
+  "versionCode": 7,
+  "status": "active",
+  "manifestSha256": "3e5733b18133383e1b7ff4a623939655d30798cac3819ba1114eeba93f2f28ed"
+}
